@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: demos3app
+
+cloud:
+  aws:
+    credentials:
+      access-key: ${AWS_ACCESS_KEY}
+      secret-key: ${AWS_SECRET_KEY}
+    region:
+      static: ${AWS_REGION}
+
+aws:
+  bucket:
+    name: ${AWS_BUCKET}
+  cloud-front:
+    distribution-domain: ${AWS_CLOUDFRONT_DOMAIN}
